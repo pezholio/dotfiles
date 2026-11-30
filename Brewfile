@@ -53,6 +53,8 @@ brew "gifsicle"
 brew "git"
 # Automatic git commit --fixup
 brew "git-absorb"
+# Prevents you from committing sensitive information to a git repo
+brew "git-secrets"
 # Image manipulation
 brew "netpbm"
 # Framework for layout and rendering of i18n text
