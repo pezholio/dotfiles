@@ -125,6 +125,8 @@ brew "redis"
 brew "ruby-build"
 # Static analysis and lint tool, for (ba)sh scripts
 brew "shellcheck"
+# SOcket CAT: netcat on steroids
+brew "socat"
 # Tool to create intelligent and beautiful documentation
 brew "sphinx-doc"
 # Secure Reliable Transport
