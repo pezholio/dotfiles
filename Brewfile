@@ -153,6 +153,8 @@ brew "yarn"
 brew "yq"
 # Multi-purpose CLI for Ministry of Justice Cloud Platform.
 brew "ministryofjustice/cloud-platform-tap/cloud-platform-cli", trusted: true
+# Password manager that keeps all passwords secure behind one password
+cask "1password"
 # Terminal interface for Antigravity agents
 cask "antigravity-cli"
 # Microsoft Azure CLI 2.0
