@@ -183,6 +183,8 @@ cask "postgres-app"
 cask "postman"
 # Plugin for AWS CLI to start and end sessions that connect to managed instances
 cask "session-manager-plugin"
+# Team communication and collaboration software
+cask "slack"
 # JDK from the Eclipse Foundation (Adoptium)
 cask "temurin"
 # Music streaming service with high fidelity sound and hi-def video quality
