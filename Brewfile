@@ -19,8 +19,6 @@ brew "awscli"
 brew "glib"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
-# C library implementing the SSH2 protocol
-brew "libssh2"
 # Pack, ship and run any application as a lightweight container
 brew "docker", link: false
 # Play, record, convert, and stream select audio and video codecs
@@ -51,6 +49,8 @@ brew "gh"
 brew "gifsicle"
 # Distributed revision control system
 brew "git"
+# C library implementing the SSH2 protocol
+brew "libssh2"
 # Automatic git commit --fixup
 brew "git-absorb"
 # Prevents you from committing sensitive information to a git repo
@@ -187,5 +187,7 @@ cask "temurin"
 cask "tidal"
 # Git client focusing on power and productivity
 cask "tower"
+# Web browser with built-in email client focusing on customization and control
+cask "vivaldi"
 # Native desktop client for WhatsApp
 cask "whatsapp"
