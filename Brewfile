@@ -155,6 +155,8 @@ brew "yq"
 brew "ministryofjustice/cloud-platform-tap/cloud-platform-cli", trusted: true
 # Terminal interface for Antigravity agents
 cask "antigravity-cli"
+# Microsoft Azure CLI 2.0
+cask "azure-cli"
 # Cross platform SQL editor and database management app
 cask "beekeeper-studio"
 # Command-line tool to set the desktop picture
@@ -163,6 +165,8 @@ cask "desktoppr"
 cask "docker-desktop"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
+# Web browser
+cask "google-chrome"
 # Tools to protect your emails and files
 cask "gpg-suite"
 # Java IDE by JetBrains
