@@ -22,6 +22,8 @@
 . "$HOME/.dotfiles/mise/activate.sh"
 # Add mise function to create a PR for settings changes
 . "$HOME/.dotfiles/mise/alias.sh"
+# Add Rubymine to path
+. "$HOME/.dotfiles/rubymine/path.sh"
 
 function sync_dotfiles_main() {
   (
