@@ -153,14 +153,14 @@ brew "yarn"
 brew "yq"
 # Multi-purpose CLI for Ministry of Justice Cloud Platform.
 brew "ministryofjustice/cloud-platform-tap/cloud-platform-cli", trusted: true
-# Password manager that keeps all passwords secure behind one password
-cask "1password"
 # Terminal interface for Antigravity agents
 cask "antigravity-cli"
 # Microsoft Azure CLI 2.0
 cask "azure-cli"
 # Cross platform SQL editor and database management app
 cask "beekeeper-studio"
+# Open source desktop password manager with encrypted vault and autofilling
+cask "bitwarden"
 # Command-line tool to set the desktop picture
 cask "desktoppr"
 # App to build and share containerised applications and microservices
@@ -181,6 +181,8 @@ cask "ngrok"
 cask "postgres-app"
 # Collaboration platform for API development
 cask "postman"
+# Ruby on Rails IDE
+cask "rubymine"
 # Plugin for AWS CLI to start and end sessions that connect to managed instances
 cask "session-manager-plugin"
 # Team communication and collaboration software
