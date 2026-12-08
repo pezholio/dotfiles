@@ -173,8 +173,6 @@ cask "google-chrome"
 cask "gpg-suite"
 # Java IDE by JetBrains
 cask "intellij-idea"
-# Keyboard customiser
-cask "karabiner-elements"
 # Reverse proxy, secure introspectable tunnels to localhost
 cask "ngrok"
 # App wrapper for Postgres
