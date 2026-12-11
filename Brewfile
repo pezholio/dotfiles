@@ -191,6 +191,8 @@ cask "temurin"
 cask "tidal"
 # Git client focusing on power and productivity
 cask "tower"
+# Google Chromium, sans integration with Google
+cask "ungoogled-chromium"
 # Web browser with built-in email client focusing on customization and control
 cask "vivaldi"
 # Native desktop client for WhatsApp
